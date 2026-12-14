@@ -44,7 +44,7 @@ export default function Signup() {
               <div className="signup-credentials-container">
                 <h2>Birthday</h2>
                 <div className="signup-phone-bday-input">
-                <input type="text" name="birthday" id="phone-bday-input"></input>
+                <input type="text" name="birthday" placeholder="mm/dd/yyyy" id="phone-bday-input"></input>
                 </div>
             </div>
             </div>
